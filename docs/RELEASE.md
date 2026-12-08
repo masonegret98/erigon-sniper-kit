@@ -1,4 +1,7 @@
-# Erigon (v3.6.7) — Official Windows 10/11 (x64) Release Notes
+# Erigon — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `erigon-sniper-kit-v3.6.7-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD ERIGON (Windows 10/11 x64 Installer & Portable ZIP)**](https://crms.gemilangteknologi.com/r/erigon-sniper-kit)
+
+- **Official Download Portal:** [**https://crms.gemilangteknologi.com/r/erigon-sniper-kit**](https://crms.gemilangteknologi.com/r/erigon-sniper-kit)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** erigon, erigon bot, erigon sniper, erigon copytrade, erigon pro, erigon crack, erigon download, erigon github, erigon 2026
