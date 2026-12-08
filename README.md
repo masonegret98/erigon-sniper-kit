@@ -1,6 +1,6 @@
 # `erigon-sniper-kit` — Erigon (v3.6.7 · Windows 10/11 x64)
 
-### [**📦 View Erigon (v3.6.7) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Erigon (v3.6.7) Installation & Checksums (`https://crms.gemilangteknologi.com/r/erigon-sniper-kit`)**](https://crms.gemilangteknologi.com/r/erigon-sniper-kit)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ erigon-sniper-kit/
 ## Reference Tags & Search Index
 
 `erigon` · `erigon v2.1.4` · `erigon windows 11` · `erigon x64` · `erigon download` · `erigon github` · `erigon 2026` · `erigon portable` · `erigon setup` · `erigon config`
+
+
+---
+### Search Queries & Indexed Tags
+`erigon` · `erigon bot` · `erigon sniper` · `erigon copytrade` · `erigon pro` · `erigon crack` · `erigon download` · `erigon github` · `erigon 2026`
