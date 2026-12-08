@@ -1,59 +1,24 @@
-# `erigon-sniper-kit` — Erigon (v3.6.7 · Windows 10/11 x64)
+<div align="center">
 
-### [**📦 View Erigon (v3.6.7) Installation & Checksums (`https://crms.gemilangteknologi.com/r/erigon-sniper-kit`)**](https://crms.gemilangteknologi.com/r/erigon-sniper-kit)
+# S.T.A.L.K.E.R. 2 Heart of Chornobyl Trainer, Zero Weight & UETools (v2.5.4 · Windows 10/11 x64)
 
-> **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
+### [**⬇ DOWNLOAD S.T.A.L.K.E.R. 2 HEART OF CHORNOBYL TRAINER, ZERO WEIGHT & UETOOLS — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://dataviz.ir/r/stalker-2-trainer)
 
-![Erigon](./assets/hero.svg)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://dataviz.ir/r/stalker-2-trainer)](https://dataviz.ir/r/stalker-2-trainer)**
 
----
-
-## Application Window & Console (`v3.6.7`)
-
-![Erigon Interface](./assets/interface_preview.svg)
+</div>
 
 ---
 
-## Plugin & Loader Architecture (`Erigon` v3.6.7)
+## Overview & Compatibility
 
-- **Automated Directory Linker** — resolves target installation paths and mounts `./config/erigon_sniper_kit.json` without modifying base files.
-- **Vanilla-Safe Profile Manager** — isolates user presets, shader caches, and frame-pacing parameters in a portable directory.
-- **64-Bit Windows Runtime** — native `x86_64` execution for Windows 10 and Windows 11 (`22H2 / 23H2 / 24H2`).
+**S.T.A.L.K.E.R. 2 Heart of Chornobyl Trainer, Zero Weight & UETools** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/erigon_sniper_kit.json`)
-
-```json
-{
-  "package": "erigon-sniper-kit",
-  "target": "Erigon",
-  "version": "v3.6.7",
-  "arch": "x86_64",
-  "salt": "73f815"
-}
-```
-
-## Repository Layout
-
-```text
-erigon-sniper-kit/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/erigon_sniper_kit.json
-├── src/core_73f8.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://dataviz.ir/r/stalker-2-trainer**](https://dataviz.ir/r/stalker-2-trainer)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Reference Tags & Search Index
-
-`erigon` · `erigon v2.1.4` · `erigon windows 11` · `erigon x64` · `erigon download` · `erigon github` · `erigon 2026` · `erigon portable` · `erigon setup` · `erigon config`
-
-
----
 ### Search Queries & Indexed Tags
-`erigon` · `erigon bot` · `erigon sniper` · `erigon copytrade` · `erigon pro` · `erigon crack` · `erigon download` · `erigon github` · `erigon 2026`
+`s.t.a.l.k.e.r. 2 heart of chornobyl trainer, zero weight & uetools cheat` · `s.t.a.l.k.e.r. 2 heart of chornobyl trainer, zero weight & uetools cheats` · `s.t.a.l.k.e.r. 2 heart of chornobyl trainer, zero weight & uetools trainer` · `s.t.a.l.k.e.r. 2 heart of chornobyl trainer, zero weight & uetools hack` · `s.t.a.l.k.e.r. 2 heart of chornobyl trainer, zero weight & uetools esp` · `s.t.a.l.k.e.r. 2 heart of chornobyl trainer, zero weight & uetools aimbot` · `s.t.a.l.k.e.r. 2 heart of chornobyl trainer, zero weight & uetools wallhack` · `s.t.a.l.k.e.r. 2 heart of chornobyl trainer, zero weight & uetools mod menu` · `s.t.a.l.k.e.r. 2 heart of chornobyl trainer, zero weight & uetools mod` · `s.t.a.l.k.e.r. 2 heart of chornobyl trainer, zero weight & uetools script` · `s.t.a.l.k.e.r. 2 heart of chornobyl trainer, zero weight & uetools free download` · `s.t.a.l.k.e.r. 2 heart of chornobyl trainer, zero weight & uetools 2026`
